@@ -1,0 +1,57 @@
+body {
+  /* font-family: Arial, sans-serif; */
+  margin: 20px;
+}
+
+.clickable {
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+}
+
+#image-container img,
+.city-image {
+  max-width: 100%;
+}
+
+.controls {
+  margin: 12px 0 30px;
+}
+
+.controls button {
+  margin-right: 8px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.goods-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.goods-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.goods-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.goods-card h3 {
+  font-size: 16px;
+  margin: 10px 0 4px;
+}
+
+.goods-card .price {
+  font-weight: bold;
+  color: #c0392b;
+  margin: 0;
+}
